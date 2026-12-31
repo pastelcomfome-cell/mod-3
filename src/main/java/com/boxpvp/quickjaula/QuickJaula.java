@@ -124,7 +124,7 @@ public class QuickJaula implements ClientModInitializer {
                     onClose();
                 }).bounds(x + i * 24, y, 22, 20).build());
             }
-            addRenderableWidget(Button.builder(Component.literal("Automático (maçã dourada)"), b -> {
+            addRenderableWidget(Button.builder(Component.literal("QuickJaula"), b -> {
                 escolherSlot(-1);
                 onClose();
             }).bounds(width / 2 - 90, y + 30, 180, 20).build());
