@@ -83,7 +83,7 @@ public class QuickJaula implements ClientModInitializer {
             }
             if (alvo < 0) return;
             Cps.contarDireito();
-            voltar = espada >= 0 ? espada : inv.getSelectedSlot();
+            voltar = inv.getSelectedSlot();
             ticks = 0;
             comendo = false;
             // itens sem tempo de uso (perola, pocao arremessavel) sao usados uma vez so
