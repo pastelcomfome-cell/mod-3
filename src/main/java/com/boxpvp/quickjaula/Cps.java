@@ -35,7 +35,7 @@ public class Cps implements ClientModInitializer {
 
             if (mc.options.hideGui) return;
             String texto = esq.size() + " | " + dir.size() + " CPS";
-            int x = 4, y = 18;
+            int x = g.guiWidth() - mc.font.width(texto) - 5, y = 5;
             g.fill(x - 2, y - 2, x + mc.font.width(texto) + 2, y + 10, 0xA0101014);
             g.drawString(mc.font, texto, x, y, 0xFFFFFFFF, true);
         });
