@@ -82,6 +82,7 @@ public class QuickJaula implements ClientModInitializer {
                 if (espada < 0 && item.is(ItemTags.SWORDS)) espada = i;
             }
             if (alvo < 0) return;
+            Cps.contarDireito();
             voltar = espada >= 0 ? espada : inv.getSelectedSlot();
             ticks = 0;
             comendo = false;
